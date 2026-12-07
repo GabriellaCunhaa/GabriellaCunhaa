@@ -112,8 +112,6 @@ minha caixa de entrada está sempre aberta. ✦
 <a href="https://www.linkedin.com/in/gabriellacunhaa/"><img src="https://img.shields.io/badge/LinkedIn-0D0B14?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/gabriellaswarttz/"><img src="https://img.shields.io/badge/Instagram-0D0B14?style=for-the-badge&logo=instagram&logoColor=D4AF37" alt="Instagram" /></a>
 <a href="mailto:gabriellacunhamaciel@gmail.com?subject=Contato%20profissional%20via%20GitHub"><img src="https://img.shields.io/badge/E--mail-0D0B14?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="E-mail" /></a>
-<a href="https://wa.me/5561981024070?text=Ol%C3%A1!%20Encontrei%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar."><img src="https://img.shields.io/badge/WhatsApp-0D0B14?style=for-the-badge&logo=whatsapp&logoColor=D4AF37" alt="WhatsApp" /></a>
-</div>
 
 <br/>
 
