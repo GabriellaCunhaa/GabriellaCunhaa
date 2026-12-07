@@ -118,8 +118,8 @@ minha caixa de entrada está sempre aberta. ✦
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/output/github-snake.svg" alt="Cobrinha comendo os quadradinhos de contribuição" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/main/dist/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/main/dist/github-snake.svg" alt="Cobrinha comendo os quadradinhos de contribuição" />
 </picture>
 
 <sub>✦ feito com café, curiosidade e muitos <code>console.log</code> ✦</sub>
