@@ -92,10 +92,10 @@
 <h2 align="center">⌁ o código em números ⌁</h2>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GabriellaCunhaa&show_icons=true&count_private=true&hide_border=false&bg_color=0D0B14&title_color=D4AF37&text_color=E6E6E6&icon_color=B57BFF&border_color=4B0082&border_radius=16&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabriellaCunhaa&layout=compact&bg_color=0D0B14&title_color=D4AF37&text_color=E6E6E6&border_color=4B0082&border_radius=16&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="165" src="./assets/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="165" src="./assets/top-langs.svg" alt="Linguagens mais usadas" />
   <br/>
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabriellaCunhaa&bg_color=0D0B14&color=E6E6E6&line=8A2BE2&point=D4AF37&area=true&area_color=4B0082&hide_border=true&radius=16&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições" />
+  <img width="92%" src="./assets/activity.svg" alt="Gráfico de contribuições" />
 </div>
 
 <br/>
