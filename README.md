@@ -69,7 +69,7 @@
 
 <p><b>🤖 Estudando</b></p>
 
-![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-2A1E05?style=for-the-badge&logo=probot&logoColor=D4AF37) ![LLMs](https://img.shields.io/badge/LLMs-2A1E05?style=for-the-badge&logo=openaigym&logoColor=D4AF37) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-2A1E05?style=for-the-badge&logo=markdown&logoColor=D4AF37)
+![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-2A1E05?style=for-the-badge&logo=probot&logoColor=D4AF37) ![LLMs](./assets/badges/llms.svg) ![Prompt Engineering](./assets/badges/prompt-engineering.svg)
 
 </div>
 
@@ -92,10 +92,10 @@
 <h2 align="center">⌁ o código em números ⌁</h2>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GabriellaCunhaa&show_icons=true&count_private=true&hide_border=false&bg_color=0D0B14&title_color=D4AF37&text_color=E6E6E6&icon_color=B57BFF&border_color=4B0082&border_radius=16&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabriellaCunhaa&layout=compact&bg_color=0D0B14&title_color=D4AF37&text_color=E6E6E6&border_color=4B0082&border_radius=16&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="165" src="./assets/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="165" src="./assets/top-langs.svg" alt="Linguagens mais usadas" />
   <br/>
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabriellaCunhaa&bg_color=0D0B14&color=E6E6E6&line=8A2BE2&point=D4AF37&area=true&area_color=4B0082&hide_border=true&radius=16&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições" />
+  <img width="92%" src="./assets/activity.svg" alt="Gráfico de contribuições" />
 </div>
 
 <br/>
@@ -108,18 +108,18 @@ minha caixa de entrada está sempre aberta. ✦
 </p>
 
 <div align="center">
-<a href="https://gabriellacunhaa.github.io/mundo-swarttz/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0D0B14?style=for-the-badge&logo=threedotjs&logoColor=D4AF37" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/gabriellacunhaa/"><img src="https://img.shields.io/badge/LinkedIn-0D0B14?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/gabriellaswarttz/"><img src="https://img.shields.io/badge/Instagram-0D0B14?style=for-the-badge&logo=instagram&logoColor=D4AF37" alt="Instagram" /></a>
-<a href="mailto:gabriellacunhamaciel@gmail.com?subject=Contato%20profissional%20via%20GitHub"><img src="https://img.shields.io/badge/E--mail-0D0B14?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="E-mail" /></a>
+<a href="https://gabriellacunhaa.github.io/mundo-swarttz/"><img src="./assets/badges/portfolio.svg" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/gabriellacunhaa/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/gabriellaswarttz/"><img src="./assets/badges/instagram.svg" alt="Instagram" /></a>
+<a href="mailto:gabriellacunhamaciel@gmail.com?subject=Contato%20profissional%20via%20GitHub"><img src="./assets/badges/email.svg" alt="E-mail" /></a>
 
 <br/>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/output/github-snake.svg" alt="Cobrinha comendo os quadradinhos de contribuição" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/main/dist/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/GabriellaCunhaa/Cobrinha_no_Perfil/main/dist/github-snake.svg" alt="Cobrinha comendo os quadradinhos de contribuição" />
 </picture>
 
 <sub>✦ feito com café, curiosidade e muitos <code>console.log</code> ✦</sub>
