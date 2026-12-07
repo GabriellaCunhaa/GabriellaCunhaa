@@ -69,7 +69,7 @@
 
 <p><b>🤖 Estudando</b></p>
 
-![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-2A1E05?style=for-the-badge&logo=probot&logoColor=D4AF37) ![LLMs](https://img.shields.io/badge/LLMs-2A1E05?style=for-the-badge&logo=openaigym&logoColor=D4AF37) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-2A1E05?style=for-the-badge&logo=markdown&logoColor=D4AF37)
+![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-2A1E05?style=for-the-badge&logo=probot&logoColor=D4AF37) ![LLMs](./assets/badges/llms.svg) ![Prompt Engineering](./assets/badges/prompt-engineering.svg)
 
 </div>
 
@@ -108,10 +108,10 @@ minha caixa de entrada está sempre aberta. ✦
 </p>
 
 <div align="center">
-<a href="https://gabriellacunhaa.github.io/mundo-swarttz/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0D0B14?style=for-the-badge&logo=threedotjs&logoColor=D4AF37" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/gabriellacunhaa/"><img src="https://img.shields.io/badge/LinkedIn-0D0B14?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/gabriellaswarttz/"><img src="https://img.shields.io/badge/Instagram-0D0B14?style=for-the-badge&logo=instagram&logoColor=D4AF37" alt="Instagram" /></a>
-<a href="mailto:gabriellacunhamaciel@gmail.com?subject=Contato%20profissional%20via%20GitHub"><img src="https://img.shields.io/badge/E--mail-0D0B14?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="E-mail" /></a>
+<a href="https://gabriellacunhaa.github.io/mundo-swarttz/"><img src="./assets/badges/portfolio.svg" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/gabriellacunhaa/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/gabriellaswarttz/"><img src="./assets/badges/instagram.svg" alt="Instagram" /></a>
+<a href="mailto:gabriellacunhamaciel@gmail.com?subject=Contato%20profissional%20via%20GitHub"><img src="./assets/badges/email.svg" alt="E-mail" /></a>
 
 <br/>
 
